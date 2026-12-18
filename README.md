@@ -15,3 +15,6 @@ In this assignment, I used PSLM 2019–20 data to study food insecurity across P
 ## 3. Province Against District
 The provincial results show that Balochistan has the highest food insecurity rate at 20.9%, followed by Sindh 13.8%, Punjab 12.7%, and Khyber Pakhtunkhwa 9.0%. However, province-level averages hide major differences between districts. For example, Awaran has 58.8% food insecurity, while Sherani has only 1.9%. Similarly, Layyah in Punjab has a much higher rate 41.0% than the provincial average. This shows that district-level data gives a clearer picture of food insecurity and helps identify areas that need more attention.
 ![Province vs District Comparison](figures/q3_province_vs_district.svg)
+
+**QUESTION04**
+Karak has 100 households, with 93 valid FIES responses. Its weighted food insecurity rate is 8.71%. It falls in Class 2 under both Quantile and Fisher–Jenks classifications. The estimate is reasonably reliable because it has more than 50 households. However, there is still some sampling uncertainty, with an approximate margin of error of ±6.1 percentage points. Therefore, its map colour should be considered an estimate, not an exact ranking.
